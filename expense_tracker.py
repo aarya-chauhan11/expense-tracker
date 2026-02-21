@@ -127,7 +127,7 @@ class ExpenseTracker:
     # ====== UPDATE TOTAL ======
     def update_total(self):
         total = sum(exp[0] for exp in self.expenses)
-        self.total_label.config(text=f"Total Expense: ₹{total}")
+        self.total_label.config(text=f"Total Expense: ₹{total:.2f}")
 
     # ====== CLEAR FIELDS ======
     def clear_fields(self):
